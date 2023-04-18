@@ -99,7 +99,7 @@
     * I can click "Edit" to make permanent changes to Boards I have created.
       * So that I can update/fix my boards to my liking.
 
-### Deleting Pins
+### Deleting Boards
 
 * As a logged in user, I want to be able to delete my Boards by clicking a Delete button associated with the Board.
   * When I'm on the `/:username`, or `/:username/:boardTitle` pages:
