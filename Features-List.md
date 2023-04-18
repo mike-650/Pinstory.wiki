@@ -34,3 +34,9 @@
 ## Search: Read
 
 - Users can search for pins
+
+## AWS: Read, Create
+
+- Users can upload photos
+
+
