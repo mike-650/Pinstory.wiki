@@ -1,5 +1,10 @@
 # Wireframes
 
+## Splash Page
+
+![PinStory (4)](https://user-images.githubusercontent.com/113942124/232637828-be84fa9d-09e5-46b6-8b9b-586d77cf346f.png)
+
+
 ## Home/Browse Page
 
 ![PinStory](https://user-images.githubusercontent.com/113942124/232613448-4d24a11c-7827-4d2e-85ed-24a3898f5d77.png)
